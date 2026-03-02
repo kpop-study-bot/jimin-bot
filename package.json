@@ -1,0 +1,15 @@
+{
+  "name": "jimin-tutor-bot",
+  "version": "1.0.0",
+  "description": "ジミン先生 LINE家庭教師ボット",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@line/bot-sdk": "^9.3.0",
+    "@anthropic-ai/sdk": "^0.27.0",
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1"
+  }
+}
